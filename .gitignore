@@ -1,0 +1,19 @@
+# Compiled binaries
+/bench
+/sir-engine
+*.exe
+
+# Test / profiling artifacts
+*.test
+*.out
+*.prof
+coverage.*
+
+# Go workspace files
+go.work
+go.work.sum
+
+# Editor / OS cruft
+.DS_Store
+.idea/
+.vscode/
